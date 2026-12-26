@@ -1,0 +1,24 @@
+{
+  "brand": "On Again (fictional)",
+  "version": "1.0",
+  "colour": {
+    "enamel": { "hex": "#BFE5D5", "use": "Backgrounds" },
+    "oxblood": { "hex": "#4B0F1E", "use": "Text and the logo pill" },
+    "porcelain": { "hex": "#FAFAF6", "use": "Paper, parcels, long reading" },
+    "pilot": { "hex": "#FF4A2E", "use": "Only the thing that is on. Never text" },
+    "steel": { "hex": "#6B5F68", "use": "Small notes on porcelain" }
+  },
+  "contrast": {
+    "oxblood on enamel": 11.1,
+    "oxblood on porcelain": 14.5,
+    "steel on porcelain": 5.8
+  },
+  "font": {
+    "headline": { "family": "Bricolage Grotesque", "weight": 800, "letterSpacing": "-0.02em" },
+    "text": { "family": "Atkinson Hyperlegible", "weights": [400, 700], "lineHeight": 1.4 }
+  },
+  "logo": {
+    "clearSpace": "0.5 x mark height",
+    "minimum": { "full": "24px or 6mm", "mark": "16px or 4mm" }
+  }
+}
