@@ -62,7 +62,7 @@ The [AI-driven marketing sample](https://github.com/sanwarHshuvo/ai-marketing-sa
 
 ## Want this for your business?
 
-[Send a project brief](https://www.sanwarhshuvo.com/contact-us/) with your business idea, your 90-day goal and what stands in the way. The finished work is a name, a logo and a brand guideline.
+[Message me on LinkedIn](https://www.linkedin.com/in/sanwarhshuvo/) with your business idea, your 90-day goal and what stands in the way. The finished work is a name, a logo and a brand guideline.
 
 ## License and contact
 
